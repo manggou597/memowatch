@@ -1,0 +1,5 @@
+<view class="container" style="padding-top: {{statusBarHeight}}px" bindtap="enter">
+  <text class="title">MemoWatch</text>
+  <text class="heart">❤</text>
+  <text class="subtitle">呵护家人健康</text>
+</view>

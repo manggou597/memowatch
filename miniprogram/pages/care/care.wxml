@@ -1,0 +1,44 @@
+<view class="page" style="padding-top: {{statusBarHeight}}px">
+  <view class="topbar">
+    <view class="tb-left" bindtap="goBack">‹</view>
+    <view class="tb-center">远程关怀</view>
+  </view>
+  <view class="content">
+  <view class="card" bindtap="toggle">
+    <view class="left">
+      <text class="label">手机互联</text>
+      <text class="sub">{{connected ? '已连接小程序' : '未连接'}}</text>
+    </view>
+    <view class="right">
+      <view class="dot" style="background:{{connected ? '#00FF00' : '#666666'}}"></view>
+      <text class="btn">{{connected ? '断开' : '连接'}}</text>
+    </view>
+  </view>
+  <view wx:if="{{connected}}" class="data">
+    <view class="row">
+      <text class="icon">❤</text>
+      <text class="label">心率</text>
+      <text class="value big">{{heartRate}} bpm</text>
+    </view>
+    <view class="row">
+      <text class="icon">📊</text>
+      <text class="label">压力</text>
+      <text class="value big">{{stress}}</text>
+    </view>
+    <view class="row">
+      <text class="icon">🫁</text>
+      <text class="label">血氧</text>
+      <text class="value big">{{bloodOxygen}}%</text>
+    </view>
+    <view class="row">
+      <text class="icon">📍</text>
+      <text class="label">位置</text>
+      <text class="value big">{{location}}</text>
+    </view>
+    <view class="row">
+      <text class="label small">同步时间</text>
+      <text class="value small">{{lastSyncTime}}</text>
+    </view>
+  </view>
+  </view>
+</view>

@@ -1,0 +1,15 @@
+<view class="page" style="padding-top: {{statusBarHeight}}px">
+  <view class="topbar">
+    <view class="left"><text class="brand">MemoWatch</text></view>
+  </view>
+  <view class="cards">
+    <view class="card" data-target="/pages/medication/medication" bindtap="go">
+      <text class="card-icon">💊</text>
+      <text class="card-text">药物提醒</text>
+    </view>
+    <view class="card" data-target="/pages/care/care" bindtap="go">
+      <text class="card-icon">🤝</text>
+      <text class="card-text">远程关怀</text>
+    </view>
+  </view>
+</view>

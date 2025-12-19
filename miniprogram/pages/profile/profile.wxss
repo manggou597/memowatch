@@ -1,0 +1,14 @@
+.page{padding:20rpx}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin:0 24rpx 16rpx}
+.tb-left{width:60rpx;height:60rpx;display:flex;align-items:center;justify-content:center;font-size:44rpx;color:#000}
+.tb-center{flex:1;text-align:center;font-size:44rpx;font-weight:700;color:#000}
+.title{text-align:center;font-size:36rpx;opacity:.9;margin-bottom:24rpx}
+.content{margin-top:16rpx}
+.section{margin-bottom:32rpx}
+.section-title{font-size:32rpx;font-weight:600;color:#000;margin-bottom:16rpx;padding-left:8rpx}
+.form{display:flex;flex-direction:column;gap:20rpx}
+.row{display:flex;align-items:center;gap:16rpx}
+.label{width:160rpx;font-size:28rpx;flex-shrink:0}
+.input{flex:1;height:88rpx;border-radius:12rpx;background:#f5f5f5;color:#000;padding:0 16rpx;font-size:28rpx}
+.btn{height:88rpx;border-radius:12rpx;background:#4ECDC4;color:#000;font-size:28rpx}
+.btn-primary{background:#FF6B6B;color:#fff}

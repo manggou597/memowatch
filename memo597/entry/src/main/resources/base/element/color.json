@@ -1,0 +1,36 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "card_background",
+      "value": "#1A1A1A"
+    },
+    {
+      "name": "breathing_text_color",
+      "value": "#4ECDC4"
+    },
+    {
+      "name": "movement_text_color",
+      "value": "#f4a259"
+    },
+    {
+      "name": "button_stop_background",
+      "value": "#FF6B6B"
+    },
+    {
+      "name": "button_text_white",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "button_breathing_background",
+      "value": "#274c77"
+    },
+    {
+      "name": "button_movement_background",
+      "value": "#355070"
+    }
+  ]
+}

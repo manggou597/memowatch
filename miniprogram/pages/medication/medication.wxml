@@ -1,0 +1,42 @@
+<view class="page" style="padding-top: {{statusBarHeight}}px">
+  <view class="topbar">
+    <view class="tb-left" bindtap="goBack">‹</view>
+    <view class="tb-center">药物提醒</view>
+  </view>
+  <view class="content">
+    <view class="list">
+    <block wx:for="{{reminders}}" wx:key="id">
+      <view class="item">
+        <view class="info">
+          <text class="icon">💊</text>
+          <text class="name">{{item.medicationName}}</text>
+          <text class="meta">{{item.quantity}} · {{item.time}}</text>
+        </view>
+        <switch checked="{{item.enabled}}" data-id="{{item.id}}" bindchange="toggle"/>
+        <button class="more" data-id="{{item.id}}" bindtap="openActions">操作</button>
+      </view>
+    </block>
+    </view>
+    <view class="fab" bindtap="openCreate">＋</view>
+  </view>
+  <view class="modal" wx:if="{{showForm}}">
+    <view class="modal-content">
+      <view class="row">
+        <text class="label">药物</text>
+        <input class="input" value="{{form.medicationName}}" bindinput="onName" placeholder="名称"/>
+      </view>
+      <view class="row">
+        <text class="label">数量</text>
+        <input class="input" value="{{form.quantity}}" bindinput="onQuantity" placeholder="例如 1片"/>
+      </view>
+      <view class="row">
+        <text class="label">时间</text>
+        <input class="input" value="{{form.time}}" bindinput="onTime" placeholder="HH:MM"/>
+      </view>
+      <view class="actions">
+        <button class="btn primary" bindtap="submitForm">保存</button>
+        <button class="btn" bindtap="closeForm">取消</button>
+      </view>
+    </view>
+  </view>
+  </view>

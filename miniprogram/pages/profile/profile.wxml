@@ -1,0 +1,44 @@
+<view class="page" style="padding-top: {{statusBarHeight}}px">
+  <view class="topbar">
+    <view class="tb-left" bindtap="goBack">‹</view>
+    <view class="tb-center">监护中心</view>
+  </view>
+  <view class="content">
+    <!-- 老人身份信息 -->
+    <view class="section">
+      <view class="section-title">老人身份</view>
+      <view class="form">
+        <view class="row">
+          <text class="label">姓名</text>
+          <input class="input" value="{{elderName}}" bindinput="onElderName" placeholder="请输入老人姓名"/>
+        </view>
+        <view class="row">
+          <text class="label">年龄</text>
+          <input class="input" type="number" value="{{elderAge}}" bindinput="onElderAge" placeholder="请输入年龄"/>
+        </view>
+        <view class="row">
+          <text class="label">紧急联系人</text>
+          <input class="input" type="tel" value="{{emergencyContact}}" bindinput="onEmergencyContact" placeholder="请输入紧急联系人电话"/>
+        </view>
+        <button class="btn btn-primary" bindtap="scanWatchQR">扫描手表二维码绑定</button>
+        <button class="btn" bindtap="saveElderInfo">保存老人信息</button>
+      </view>
+    </view>
+    
+    <!-- 系统配置 -->
+    <view class="section">
+      <view class="section-title">系统配置</view>
+      <view class="form">
+        <view class="row">
+          <text class="label">设备ID</text>
+          <input class="input" value="{{deviceId}}" bindinput="onDeviceId" placeholder="MemoWatch_..."/>
+        </view>
+        <view class="row">
+          <text class="label">接口地址</text>
+          <input class="input" value="{{baseURL}}" bindinput="onBaseURL" placeholder="https://api.example.com"/>
+        </view>
+        <button class="btn" bindtap="save">保存配置</button>
+      </view>
+    </view>
+  </view>
+</view>

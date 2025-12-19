@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "internet_permission_reason",
+      "value": "需要网络权限以同步健康数据和用药提醒"
+    },
+    {
+      "name": "network_info_permission_reason",
+      "value": "需要网络信息权限以检测网络连接状态"
+    }
+  ]
+}

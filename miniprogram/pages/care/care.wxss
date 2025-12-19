@@ -1,0 +1,21 @@
+.page{padding:40rpx;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-start}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin:0 24rpx 16rpx}
+.tb-left{width:60rpx;height:60rpx;display:flex;align-items:center;justify-content:center;font-size:44rpx;color:#000}
+.tb-center{flex:1;text-align:center;font-size:44rpx;font-weight:700;color:#000}
+.tb-right{display:flex;gap:16rpx}
+.icon-btn{width:72rpx;height:40rpx;border-radius:20rpx;border:1px solid #000;display:flex;align-items:center;justify-content:center;font-size:26rpx}
+.content{margin-top:16rpx}
+.title{text-align:center;font-size:44rpx;margin-bottom:32rpx}
+.card{display:flex;justify-content:space-between;align-items:center;background:#f8f8f8;border-radius:24rpx;padding:24rpx;color:#000}
+.left{display:flex;flex-direction:column}
+.label{font-size:36rpx}
+.sub{font-size:28rpx;opacity:.6;margin-top:6rpx}
+.right{display:flex;align-items:center;gap:12rpx}
+.dot{width:16rpx;height:16rpx;border-radius:8rpx}
+.btn{font-size:24rpx;color:#4ECDC4}
+.data{background:#f8f8f8;border-radius:24rpx;margin-top:24rpx;padding:24rpx;display:flex;flex-direction:column;gap:16rpx;color:#000}
+.row{display:flex;align-items:center;gap:16rpx}
+.icon{font-size:44rpx}
+.value{font-size:40rpx}
+.big{font-size:44rpx;font-weight:700}
+.small{font-size:28rpx;opacity:.8}
